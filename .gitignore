@@ -1,0 +1,18 @@
+# Arquivos locais e internos
+/interno/
+*checklist*
+.DS_Store
+
+# Segredos e credenciais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*credentials*
+*secret*
+
+# Ferramentas e builds
+node_modules/
+dist/
+.cache/
