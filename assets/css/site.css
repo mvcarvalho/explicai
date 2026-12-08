@@ -225,7 +225,7 @@ h2 {
 }
 
 .about-page {
-  width: min(760px, calc(100% - 40px));
+  width: min(720px, calc(100% - 40px));
 }
 
 .about-hero {
