@@ -14,5 +14,4 @@
 
 # Ferramentas e builds
 node_modules/
-dist/
 .cache/
