@@ -224,8 +224,16 @@ h2 {
   background: rgba(246, 239, 227, 0.12);
 }
 
+.about-page {
+  width: min(760px, calc(100% - 40px));
+}
+
 .about-hero {
-  max-width: 880px;
+  max-width: none;
+}
+
+.about-page h1 {
+  font-size: clamp(3.2rem, 8vw, 5.5rem);
 }
 
 .cafe-frame {
@@ -246,7 +254,11 @@ h2 {
   font-family: Newsreader, Georgia, "Times New Roman", serif;
   font-size: clamp(1.25rem, 2.4vw, 1.55rem);
   line-height: 1.65;
-  max-width: 46rem;
+  max-width: none;
+}
+
+.about-copy h2 {
+  margin-top: clamp(44px, 7vw, 72px);
 }
 
 .site-footer {
