@@ -4,38 +4,40 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Página não encontrada — Explicaí</title>
+  <meta name="description" content="A página que você procurava não está por aqui.">
   <meta name="robots" content="noindex">
   <link rel="icon" href="/assets/img/logo-explicai.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,650&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500;1,6..72,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/site.css">
   <script src="/assets/js/site.js"></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/" aria-label="Explicaí — página inicial">
-      <img data-logo src="/assets/img/logo-explicai.svg" alt="Explicaí">
+      <span class="brand-logo-wrap"><img data-logo src="/assets/img/logo-explicai.svg" alt="Explicaí"></span>
+      <span class="brand-domain">EXPLICAI.BLOG.BR</span>
     </a>
     <nav class="site-nav" aria-label="Navegação principal">
       <a href="/">Início</a>
       <a href="/artigos/">Artigos</a>
       <a href="/sobre/">Sobre</a>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">
-        <span data-theme-label>Cafeteria à noite</span>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Alternar entre cafeteria de dia e cafeteria à noite">
+        <span class="theme-icon" data-theme-icon aria-hidden="true">☾</span><span data-theme-label>Cafeteria à noite</span>
       </button>
     </nav>
   </header>
-
-  <main class="page">
-    <p class="eyebrow">404</p>
-    <h1>Essa mesa está vazia.</h1>
-    <p class="lede">A página que você procurava não está por aqui. Volta para o início e pega um café.</p>
-  </main>
-
+  <main class="page narrow-page not-found"><p class="eyebrow">404</p><h1>Essa mesa está vazia.</h1><p class="lede">A página que você procurava não está por aqui. Volta para o início e pega um café.</p><a class="button button-brown" href="/">Voltar para a página inicial</a></main>
   <footer class="site-footer">
-    <p>Explicaí</p>
-    <p>Tecnologia explicada sem pressa.</p>
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="/" aria-label="Explicaí — página inicial">
+        <span class="brand-logo-wrap"><img data-logo src="/assets/img/logo-explicai.svg" alt="Explicaí"></span>
+        <span class="brand-domain">EXPLICAI.BLOG.BR</span>
+      </a>
+      <p>explicai.blog.br — tecnologia explicada sem pressa.</p>
+    </div>
+    <p class="footer-valdisney">Valdisney dormiu durante a produção desta página.</p>
   </footer>
 </body>
 </html>
