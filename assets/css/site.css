@@ -410,8 +410,10 @@
 
       /* ---------- Responsivo ---------- */
       @media (max-width:560px){
-        .site-head{flex-direction:column;align-items:flex-start;gap:.4rem}
-        .site-nav{margin-left:-.9rem}
+        .site-head{flex-direction:column;align-items:center;gap:.55rem;padding:1.1rem 0 .9rem}
+        .wordmark small{display:none}
+        .site-nav{flex-wrap:nowrap;justify-content:center;gap:.1rem;max-width:100%}
+        .site-nav a,.site-nav button{padding:.45rem .55rem;font-size:.88rem;white-space:nowrap}
       }
       @media (max-width:760px){
         .opening{grid-template-columns:1fr;gap:1.4rem}
