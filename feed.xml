@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Explicaí</title>
+    <link>https://explicai.blog.br/</link>
+    <description>Tecnologia explicada de um jeito descomplicado, sem hype e sem pressa.</description>
+    <language>pt-BR</language>
+    <atom:link href="https://explicai.blog.br/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A sua senha é segura mesmo?</title>
+      <link>https://explicai.blog.br/artigos/a-sua-senha-e-segura-mesmo/</link>
+      <guid isPermaLink="true">https://explicai.blog.br/artigos/a-sua-senha-e-segura-mesmo/</guid>
+      <description>Uma senha longa, fácil de lembrar e difícil de adivinhar pode proteger melhor do que um monte de símbolos impossíveis de decorar.</description>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 -0300</pubDate>
+    </item>
+  </channel>
+</rss>
