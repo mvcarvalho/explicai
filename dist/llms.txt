@@ -1,0 +1,16 @@
+# Explicaí
+
+> Tecnologia explicada de um jeito descomplicado, sem hype e sem pressa. Blog em português brasileiro, escrito por Mateus Carvalho para leitores não especialistas.
+
+O Explicaí explica tecnologia, segurança e inteligência artificial em linguagem acessível, com analogias e conversa direta com o leitor. O conteúdo é escrito e revisado por Mateus Carvalho.
+
+## Artigos publicados
+
+- [A sua senha é segura mesmo?](https://explicai.blog.br/artigos/a-sua-senha-e-segura-mesmo/): por que uma senha longa, fácil de lembrar e difícil de adivinhar pode proteger melhor do que um monte de símbolos impossíveis de decorar (7 de dezembro de 2026).
+
+## Páginas
+
+- [Página inicial](https://explicai.blog.br/)
+- [Artigos](https://explicai.blog.br/artigos/)
+- [Quem está puxando este papo? (Sobre)](https://explicai.blog.br/sobre/)
+- [RSS](https://explicai.blog.br/feed.xml)

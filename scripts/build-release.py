@@ -12,6 +12,7 @@ PUBLIC_PATHS = [
     "robots.txt",
     "sitemap.xml",
     "feed.xml",
+    "llms.txt",
     "artigos",
     "sobre",
     "assets",
