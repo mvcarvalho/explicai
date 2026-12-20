@@ -8,6 +8,8 @@ O Explicaí explica tecnologia, segurança e inteligência artificial em linguag
 
 - [A sua senha é segura mesmo?](https://explicai.blog.br/artigos/a-sua-senha-e-segura-mesmo/): por que uma senha longa, fácil de lembrar e difícil de adivinhar pode proteger melhor do que um monte de símbolos impossíveis de decorar (7 de dezembro de 2026).
 
+- [Aquela mensagem era golpe? Aprenda a desconfiar](https://explicai.blog.br/artigos/aquela-mensagem-era-golpe/): golpe bom parece exatamente o que você esperava receber; três perguntas antes de clicar, pagar ou passar qualquer código (20 de dezembro de 2026).
+
 ## Páginas
 
 - [Página inicial](https://explicai.blog.br/)
